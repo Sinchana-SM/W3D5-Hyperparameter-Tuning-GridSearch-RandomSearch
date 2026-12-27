@@ -1,0 +1,4 @@
+model,best_cv_f1,best_params,accuracy,precision,recall,f1,roc_auc
+SVM / GridSearchCV,0.9810153888265501,"{'model__C': 0.1, 'model__gamma': 'scale', 'model__kernel': 'linear'}",0.9824561403508771,0.9861111111111112,0.9861111111111112,0.9861111111111112,0.9937169312169313
+KNN / GridSearchCV,0.9773897261895368,"{'model__n_neighbors': 3, 'model__p': 1, 'model__weights': 'uniform'}",0.9649122807017544,0.9594594594594594,0.9861111111111112,0.9726027397260274,0.9713955026455027
+Random Forest / RandomizedSearchCV,0.9701813114156721,"{'model__n_estimators': 200, 'model__min_samples_split': 6, 'model__min_samples_leaf': 2, 'model__max_features': 'log2', 'model__max_depth': None}",0.9473684210526315,0.9583333333333334,0.9583333333333334,0.9583333333333334,0.9927248677248677
